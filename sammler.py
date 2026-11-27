@@ -9,7 +9,8 @@ API_KEY = os.environ.get("GEMINI_API_KEY", "")
 
 # Base64-dekodierte Basis-URLs, damit beim Kopieren nichts gekürzt wird
 NEWS_BASE = base64.b64decode("aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL3NlYXJjaD9xPQ==").decode("utf-8")
-GEMINI_BASE = base64.b64decode("aHR0cHM6Ly9nZW5lcmF0aXZlbGFuZ3VhZ2UuZ29vZ2xlYXBpcy5jb20vdjFiZXRhL21vZGVscy9nZW1pbmktMi41LWZsYXNoOmdlbmVyYXRlQ29udGVudD9rZXk9").decode("utf-8")
+GEMINI_BASE = base64.b64decode("aHR0cHM6Ly9nZW5lcmF0aXZlbGFuZ3VhZ2UuZ29vZ2xlYXBpcy5jb20vdjFiZXRhL21vZGVscy9nZW1pbmktMy41LWZsYXNoLWxpdGU6Z2VuZXJhdGVDb250ZW50P2tleT0=").decode("utf-8")
+
 
 def hole_aktuelle_angebots_infos():
     suchbegriffe = [
