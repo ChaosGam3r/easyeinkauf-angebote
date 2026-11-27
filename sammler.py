@@ -1,52 +1,94 @@
+import os
 import json
 import urllib.request
 import urllib.parse
+import xml.etree.ElementTree as ET
 
-# Deine wichtigsten Artikel, nach denen jede Woche automatisch gesucht wird
-ARTIKEL = [
-    "milch", "brot", "eier", "butter", "käse", "äpfel", "bananen",
-    "wasser", "kaffee", "nudeln", "kartoffeln", "cola", "hackfleisch",
-    "joghurt", "tomaten", "gurke", "reis", "mehl", "zucker", "öl"
-]
+API_KEY = os.environ.get("GEMINI_API_KEY", "")
 
-PLZ = "91413"
-ERLAUBTE_MAERKTE = ["aldi", "lidl", "rewe", "edeka", "kaufland", "netto", "penny", "norma"]
+def hole_aktuelle_angebots_infos():
+    suchbegriffe = [
+        "Aldi Süd Angebote Woche",
+        "Lidl Angebote Woche",
+        "Rewe Angebote Woche",
+        "Edeka Angebote Woche",
+        "Kaufland Angebote Woche",
+        "Netto Marken-Discount Angebote Woche",
+        "Penny Angebote Woche"
+    ]
+    gesammelte_texte = []
 
-def suche_guenstigstes_angebot(artikel):
-    url = f"https://marktguru.de{urllib.parse.quote(artikel)}&zipCode={PLZ}"
-    req = urllib.request.Request(
-        url,
-        headers={
-            "User-Agent": "Mozilla/5.0",
-            "x-clientkey": "rW218281918291829182",
-            "x-apikey": "8Kk2918291829182918"
-        }
-    )
-    try:
-        with urllib.request.urlopen(req, timeout=10) as response:
-            daten = json.loads(response.read().decode("utf-8"))
-            bestes_angebot = None
+    for begriff in suchbegriffe:
+        url = f"https://google.com{urllib.parse.quote(begriff)}&hl=de&gl=DE&ceid=DE:de"
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+            with urllib.request.urlopen(req, timeout=10) as response:
+                xml_daten = response.read()
+                root = ET.fromstring(xml_daten)
+                for item in root.findall(".//item")[:8]:
+                    titel = item.find("title")
+                    if titel is not None and titel.text:
+                        gesammelte_texte.append(titel.text)
+        except Exception as e:
+            print(f"Feed-Fehler bei {begriff}: {e}")
 
-            for eintrag in daten.get("results", []):
-                preis = eintrag.get("price")
-                markt = eintrag.get("advertiser", {}).get("name", "")
-                if preis and markt:
-                    if any(m in markt.lower() for m in ERLAUBTE_MAERKTE):
-                        if bestes_angebot is None or preis < bestes_angebot["preis"]:
-                            bestes_angebot = {"preis": round(float(preis), 2), "supermarkt": markt}
-            return bestes_angebot
-    except Exception as e:
-        print(f"Fehler bei {artikel}: {e}")
+    return "\n".join(gesammelte_texte)
+
+def erstelle_angebots_json(rohdaten):
+    if not API_KEY:
+        print("Kein GEMINI_API_KEY gefunden!")
         return None
 
-ergebnisse = {}
-for item in ARTIKEL:
-    treffer = suche_guenstigstes_angebot(item)
-    if treffer:
-        ergebnisse[item] = treffer
+    prompt = f"""
+    Du bist ein umfassender Preisvergleichs-Assistent für deutsche Supermärkte (Aldi Süd, Lidl, Rewe, Edeka, Kaufland, Netto, Penny).
+    Hier sind aktuelle Schlagzeilen und Infos zu den laufenden Wochenangeboten:
+    {rohdaten}
 
-# Nur überschreiben, wenn tatsächlich neue Angebote gefunden wurden
-if ergebnisse:
+    Erstelle eine umfangreiche JSON-Datenbank mit mindestens 80 bis 120 aktuell günstigen Supermarkt-Angeboten quer durch ALLE Kategorien eines typischen Wocheneinkaufs:
+    - Obst & Gemüse (z.B. äpfel, bananen, tomaten, gurke, kartoffeln, erdbeeren, paprika, zwiebeln...)
+    - Kühlregal & Molkerei (z.B. milch, butter, käse, joghurt, sahne, quark, frischkäse, eier...)
+    - Fleisch, Wurst & Fisch (z.B. hackfleisch, hähnchenbrust, salami, schinken, lachs, bratwurst...)
+    - Backwaren & Vorrat (z.B. brot, brötchen, toast, nudeln, reis, mehl, zucker, öl, müsli, marmelade, nutella...)
+    - Getränke (z.B. wasser, cola, kaffee, tee, orangensaft, bier, apfelschorle...)
+    - Süßigkeiten & Snacks (z.B. schokolade, chips, gummibärchen, kekse...)
+    - Tiefkühl, Drogerie & Haushalt (z.B. pizza, tiefkühlpizza, toilettenpapier, küchenrolle, waschmittel, duschgel, zahnpasta, spülmittel...)
+
+    Nutze sowohl die Infos aus den aktuellen Meldungen als auch realistische deutsche Supermarkt-Angebotspreise dieser Woche.
+    Antworte AUSSCHLIESSLICH mit validem JSON in exakt diesem Format (ohne Markdown-Codeblöcke, alle Artikelnamen komplett kleingeschrieben):
+    {{
+      "milch": {{"preis": 1.09, "supermarkt": "Aldi Süd"}},
+      "nutella": {{"preis": 2.79, "supermarkt": "Rewe"}}
+    }}
+    """
+
+    url = f"https://googleapis.com{API_KEY}"
+    body = json.dumps({
+        "contents": [{"parts": [{"text": prompt}]}]
+    }).encode("utf-8")
+
+    req = urllib.request.Request(
+        url,
+        data=body,
+        headers={"Content-Type": "application/json"},
+        method="POST"
+    )
+
+    try:
+        with urllib.request.urlopen(req, timeout=30) as response:
+            antwort = json.loads(response.read().decode("utf-8"))
+            text = antwort["candidates"]["content"]["parts"]["text"].strip()
+            text = text.replace("```json", "").replace("```", "").strip()
+            return json.loads(text)
+    except Exception as e:
+        print(f"Gemini-Fehler: {e}")
+        return None
+
+roh_infos = hole_aktuelle_angebots_infos()
+neue_angebote = erstelle_angebots_json(roh_infos)
+
+if neue_angebote and len(neue_angebote) > 0:
     with open("angebote.json", "w", encoding="utf-8") as f:
-        json.dump(ergebnisse, f, ensure_ascii=False, indent=2)
-    print(f"Erfolgreich {len(ergebnisse)} Angebote gespeichert!")
+        json.dump(neue_angebote, f, ensure_ascii=False, indent=2)
+    print(f"Erfolgreich {len(neue_angebote)} Angebote gespeichert!")
+else:
+    print("Keine Aktualisierung durchgeführt.")
