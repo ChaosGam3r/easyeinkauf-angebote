@@ -50,23 +50,22 @@ def erstelle_angebots_json(rohdaten):
     Hier sind aktuelle Schlagzeilen zu den laufenden Wochenangeboten:
     {rohdaten}
 
-    Erstelle eine große JSON-Datenbank mit 160 bis 220 Produkten, die SOWOHL aktuelle Wochenangebote ALS AUCH reguläre Standard-Supermarktpreise für Alltagsprodukte enthält!
-    WICHTIG: Nimm unbedingt sowohl Marken- als auch Eigenmarken-Begriffe und typische Synonyme auf, z.B.:
-    - Getränke: wasser, mineralwasser, cola, coca-cola, fanta, sprite, spezi, cola-mix, mezzo mix, apfelschorle, orangensaft, apfelsaft, eistee, kaffee, espresso, kakao, tee, bier, pils, weizenbier, radler, energy drink, red bull
-    - Fleisch, Wurst & Fisch: schweinebraten, rinderbraten, schnitzel, schweineschnitzel, putenschnitzel, hähnchenbrust, hackfleisch, rinderhack, bratwurst, wiener würstchen, salami, schinken, kochschinken, leberwurst, speck, lachs, thunfisch
-    - Kühlregal & Molkerei: milch, h-milch, frischmilch, hafermilch, butter, margarine, käse, gouda, emmentaler, mozzarella, frischkäse, quark, joghurt, fruchtjoghurt, sahne, schlagsahne, schmand, eier
-    - Obst & Gemüse: äpfel, bananen, birnen, trauben, erdbeeren, orangen, mandarinen, zitronen, tomaten, cherrytomaten, gurke, salat, eisbergsalat, paprika, zwiebeln, knoblauch, karotten, möhren, kartoffeln, champignons, zucchini, brokkoli
-    - Backwaren & Frühstück: brot, mischbrot, vollkornbrot, toast, toastbrot, brötchen, aufbackbrötchen, croissants, müsli, cornflakes, haferflocken, marmelade, konfitüre, nutella, honig
-    - Vorrat & Kochen: nudeln, spaghetti, penne, reis, basmatireis, mehl, zucker, salz, pfeffer, öl, olivenöl, sonnenblumenöl, essig, tomatenmark, passierte tomaten, pesto, brühe, ketchup, mayonnaise, senf
-    - Tiefkühl, Süßigkeiten & Haushalt: pizza, tiefkühlpizza, pommes, fischstäbchen, spinat, eis, schokolade, milka, gummibärchen, haribo, chips, kekse, toilettenpapier, küchenrolle, taschentücher, waschmittel, weichspüler, spülmittel, geschirrspültabs, duschgel, shampoo, zahnpasta, seife, müllbeutel
+    Erstelle eine große JSON-Datenbank mit 150 bis 200 Produkten (sowohl Wochenangebote als auch reguläre Alltagsprodukte inkl. Fanta, Sprite, Spezi, Cola-Mix, Schweinebraten, Schnitzel, Hackfleisch, Obst, Gemüse, Milchprodukte, Backwaren, Tiefkühl, Süßigkeiten, Drogerie).
+    WICHTIG: Gib für JEDES Produkt eine Liste der 3 günstigsten unterschiedlichen Supermärkte (sortiert vom günstigsten zum drittgünstigsten) an, damit Nutzer Märkte ausfiltern können, die es in ihrer Stadt nicht gibt!
+    Nutze exakt diese Supermarktnamen: "Aldi Süd", "Lidl", "Rewe", "Edeka", "Kaufland", "Netto", "Penny".
 
-    Wenn ein Artikel diese Woche im Angebot ist, nutze den Angebotspreis und den Angebots-Supermarkt. Wenn er nicht im Angebot ist, nutze den realistischen aktuell günstigsten Normalpreis in deutschen Supermärkten (z.B. Aldi Süd, Lidl, Kaufland).
     Antworte AUSSCHLIESSLICH mit validem JSON in exakt diesem Format (ohne Markdown-Codeblöcke, alle Artikelnamen komplett kleingeschrieben):
     {{
-      "fanta": {{"preis": 1.29, "supermarkt": "Lidl"}},
-      "spezi": {{"preis": 1.19, "supermarkt": "Aldi Süd"}},
-      "cola-mix": {{"preis": 0.79, "supermarkt": "Aldi Süd"}},
-      "schweinebraten": {{"preis": 6.99, "supermarkt": "Kaufland"}}
+      "fanta": [
+        {{"preis": 1.19, "supermarkt": "Penny"}},
+        {{"preis": 1.29, "supermarkt": "Lidl"}},
+        {{"preis": 1.39, "supermarkt": "Rewe"}}
+      ],
+      "schweinebraten": [
+        {{"preis": 6.49, "supermarkt": "Penny"}},
+        {{"preis": 6.99, "supermarkt": "Kaufland"}},
+        {{"preis": 7.49, "supermarkt": "Aldi Süd"}}
+      ]
     }}
     """
 
@@ -100,6 +99,6 @@ neue_angebote = erstelle_angebots_json(roh_infos)
 if neue_angebote and len(neue_angebote) > 0:
     with open("angebote.json", "w", encoding="utf-8") as f:
         json.dump(neue_angebote, f, ensure_ascii=False, indent=2)
-    print(f"Erfolgreich {len(neue_angebote)} Produkte gespeichert!")
+    print(f"Erfolgreich {len(neue_angebote)} Produkte mit Alternativ-Märkten gespeichert!")
 else:
     print("Keine Aktualisierung durchgeführt.")
