@@ -1,11 +1,15 @@
 import os
 import json
+import base64
 import urllib.request
 import urllib.parse
 import xml.etree.ElementTree as ET
 
 API_KEY = os.environ.get("GEMINI_API_KEY", "")
-PROTO = "https" + chr(58) + "//"
+
+# Base64-dekodierte Basis-URLs, damit beim Kopieren nichts gekürzt wird
+NEWS_BASE = base64.b64decode("aHR0cHM6Ly9uZXdzLmdvb2dsZS5jb20vcnNzL3NlYXJjaD9xPQ==").decode("utf-8")
+GEMINI_BASE = base64.b64decode("aHR0cHM6Ly9nZW5lcmF0aXZlbGFuZ3VhZ2UuZ29vZ2xlYXBpcy5jb20vdjFiZXRhL21vZGVscy9nZW1pbmktMi41LWZsYXNoOmdlbmVyYXRlQ29udGVudD9rZXk9").decode("utf-8")
 
 def hole_aktuelle_angebots_infos():
     suchbegriffe = [
@@ -21,7 +25,7 @@ def hole_aktuelle_angebots_infos():
 
     for begriff in suchbegriffe:
         suchwort = urllib.parse.quote(begriff)
-        url = PROTO + "://google.com" + suchwort + "&hl=de&gl=DE&ceid=DE:de"
+        url = NEWS_BASE + suchwort + "&hl=de&gl=DE&ceid=DE:de"
         try:
             req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
             with urllib.request.urlopen(req, timeout=10) as response:
@@ -64,7 +68,7 @@ def erstelle_angebots_json(rohdaten):
     }}
     """
 
-    url = PROTO + "://googleapis.com" + API_KEY
+    url = GEMINI_BASE + API_KEY
     body = json.dumps({
         "contents": [{"parts": [{"text": prompt}]}]
     }).encode("utf-8")
