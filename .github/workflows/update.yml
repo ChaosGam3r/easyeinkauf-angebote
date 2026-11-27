@@ -1,0 +1,32 @@
+name: Wochenangebote aktualisieren
+
+on:
+  schedule:
+    - cron: '0 5 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-angebote:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Repository laden
+        uses: actions/checkout@v4
+
+      - name: Python einrichten
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Angebote sammeln
+        run: python sammler.py
+
+      - name: Neue Angebote speichern
+        run: |
+          git config --local user.email "github-actions[bot]@://github.com"
+          git config --local user.name "github-actions[bot]"
+          git add angebote.json
+          git diff --quiet && git diff --staged --quiet || git commit -m "Automatische Wochenangebote aktualisiert"
+          git push
