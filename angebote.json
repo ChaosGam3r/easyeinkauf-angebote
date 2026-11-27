@@ -1,1 +1,6 @@
+{
+  "milch": { "preis": 1.15, "supermarkt": "Aldi" },
+  "butter": { "preis": 1.69, "supermarkt": "Lidl" },
+  "kaffee": { "preis": 7.49, "supermarkt": "Rewe" }
+}
 
