@@ -5,6 +5,7 @@ import urllib.parse
 import xml.etree.ElementTree as ET
 
 API_KEY = os.environ.get("GEMINI_API_KEY", "")
+PROTO = "https" + chr(58) + "//"
 
 def hole_aktuelle_angebots_infos():
     suchbegriffe = [
@@ -19,13 +20,15 @@ def hole_aktuelle_angebots_infos():
     gesammelte_texte = []
 
     for begriff in suchbegriffe:
-        url = f"https://google.com{urllib.parse.quote(begriff)}&hl=de&gl=DE&ceid=DE:de"
+        suchwort = urllib.parse.quote(begriff)
+        url = PROTO + "://google.com" + suchwort + "&hl=de&gl=DE&ceid=DE:de"
         try:
             req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
             with urllib.request.urlopen(req, timeout=10) as response:
                 xml_daten = response.read()
                 root = ET.fromstring(xml_daten)
-                for item in root.findall(".//item")[:8]:
+                eintraege = root.findall(".//item")
+                for item in eintraege[:8]:
                     titel = item.find("title")
                     if titel is not None and titel.text:
                         gesammelte_texte.append(titel.text)
@@ -61,7 +64,7 @@ def erstelle_angebots_json(rohdaten):
     }}
     """
 
-    url = f"https://googleapis.com{API_KEY}"
+    url = PROTO + "://googleapis.com" + API_KEY
     body = json.dumps({
         "contents": [{"parts": [{"text": prompt}]}]
     }).encode("utf-8")
@@ -76,7 +79,9 @@ def erstelle_angebots_json(rohdaten):
     try:
         with urllib.request.urlopen(req, timeout=30) as response:
             antwort = json.loads(response.read().decode("utf-8"))
-            text = antwort["candidates"]["content"]["parts"]["text"].strip()
+            kandidat = antwort.get("candidates").pop(0)
+            teil = kandidat.get("content").get("parts").pop(0)
+            text = teil.get("text").strip()
             text = text.replace("```json", "").replace("```", "").strip()
             return json.loads(text)
     except Exception as e:
