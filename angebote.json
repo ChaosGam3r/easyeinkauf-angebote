@@ -23,36 +23,36 @@
       "supermarkt": "Netto"
     },
     {
-      "preis": 1.29,
-      "supermarkt": "Lidl"
+      "preis": 1.35,
+      "supermarkt": "Aldi Süd"
     }
   ],
   "spezi": [
     {
       "preis": 0.99,
-      "supermarkt": "Aldi Süd"
+      "supermarkt": "Lidl"
     },
     {
       "preis": 1.09,
       "supermarkt": "Kaufland"
     },
     {
-      "preis": 1.15,
-      "supermarkt": "Netto"
+      "preis": 1.19,
+      "supermarkt": "Rewe"
     }
   ],
   "cola-mix": [
     {
       "preis": 0.89,
-      "supermarkt": "Netto"
-    },
-    {
-      "preis": 0.95,
       "supermarkt": "Penny"
     },
     {
-      "preis": 0.99,
+      "preis": 0.95,
       "supermarkt": "Aldi Süd"
+    },
+    {
+      "preis": 1.09,
+      "supermarkt": "Edeka"
     }
   ],
   "schweinebraten": [
@@ -76,11 +76,11 @@
     },
     {
       "preis": 8.49,
-      "supermarkt": "Aldi Süd"
+      "supermarkt": "Kaufland"
     },
     {
       "preis": 8.99,
-      "supermarkt": "Kaufland"
+      "supermarkt": "Rewe"
     }
   ],
   "hackfleisch": [
@@ -90,11 +90,11 @@
     },
     {
       "preis": 4.19,
-      "supermarkt": "Lidl"
+      "supermarkt": "Netto"
     },
     {
       "preis": 4.49,
-      "supermarkt": "Netto"
+      "supermarkt": "Edeka"
     }
   ],
   "bananen": [
@@ -127,30 +127,44 @@
   ],
   "tomaten": [
     {
-      "preis": 1.79,
+      "preis": 1.49,
       "supermarkt": "Lidl"
     },
     {
-      "preis": 1.89,
-      "supermarkt": "Aldi Süd"
+      "preis": 1.59,
+      "supermarkt": "Netto"
     },
     {
-      "preis": 1.99,
-      "supermarkt": "Netto"
+      "preis": 1.79,
+      "supermarkt": "Rewe"
     }
   ],
-  "gurken": [
+  "gurke": [
     {
       "preis": 0.69,
       "supermarkt": "Aldi Süd"
     },
     {
       "preis": 0.75,
-      "supermarkt": "Lidl"
+      "supermarkt": "Kaufland"
     },
     {
       "preis": 0.79,
       "supermarkt": "Penny"
+    }
+  ],
+  "kartoffeln": [
+    {
+      "preis": 2.49,
+      "supermarkt": "Kaufland"
+    },
+    {
+      "preis": 2.79,
+      "supermarkt": "Netto"
+    },
+    {
+      "preis": 2.99,
+      "supermarkt": "Edeka"
     }
   ],
   "milch": [
@@ -164,77 +178,77 @@
     },
     {
       "preis": 1.09,
-      "supermarkt": "Netto"
+      "supermarkt": "Penny"
     }
   ],
   "butter": [
     {
-      "preis": 1.39,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 1.39,
+      "preis": 1.69,
       "supermarkt": "Lidl"
     },
     {
-      "preis": 1.45,
-      "supermarkt": "Penny"
+      "preis": 1.75,
+      "supermarkt": "Aldi Süd"
+    },
+    {
+      "preis": 1.89,
+      "supermarkt": "Kaufland"
     }
   ],
-  "gouda": [
+  "käse": [
     {
-      "preis": 2.49,
+      "preis": 2.29,
+      "supermarkt": "Penny"
+    },
+    {
+      "preis": 2.39,
       "supermarkt": "Netto"
     },
     {
-      "preis": 2.59,
+      "preis": 2.49,
+      "supermarkt": "Rewe"
+    }
+  ],
+  "raclette-käse": [
+    {
+      "preis": 2.49,
       "supermarkt": "Aldi Süd"
     },
     {
       "preis": 2.69,
       "supermarkt": "Lidl"
-    }
-  ],
-  "frischkäse": [
-    {
-      "preis": 0.99,
-      "supermarkt": "Aldi Süd"
     },
     {
-      "preis": 1.05,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 1.15,
-      "supermarkt": "Penny"
+      "preis": 2.99,
+      "supermarkt": "Kaufland"
     }
   ],
   "joghurt": [
     {
-      "preis": 0.65,
-      "supermarkt": "Penny"
-    },
-    {
-      "preis": 0.69,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 0.75,
-      "supermarkt": "Kaufland"
-    }
-  ],
-  "eier": [
-    {
-      "preis": 1.89,
+      "preis": 0.49,
       "supermarkt": "Lidl"
     },
     {
-      "preis": 1.95,
+      "preis": 0.55,
       "supermarkt": "Aldi Süd"
     },
     {
-      "preis": 1.99,
-      "supermarkt": "Netto"
+      "preis": 0.59,
+      "supermarkt": "Rewe"
+    }
+  ],
+  "quark": [
+    {
+      "preis": 1.19,
+      "supermarkt": "Aldi Süd"
+    },
+    {
+      "preis": 1.25,
+      "supermarkt": "Penny"
+    },
+    {
+      "preis": 1.29,
+      "supermarkt": "Edeka"
     }
   ],
   "brot": [
@@ -243,99 +257,29 @@
       "supermarkt": "Kaufland"
     },
     {
-      "preis": 1.59,
-      "supermarkt": "Rewe"
+      "preis": 1.69,
+      "supermarkt": "Netto"
     },
     {
-      "preis": 1.69,
-      "supermarkt": "Edeka"
+      "preis": 1.79,
+      "supermarkt": "Rewe"
     }
   ],
   "brötchen": [
     {
       "preis": 0.15,
-      "supermarkt": "Aldi Süd"
+      "supermarkt": "Lidl"
     },
     {
       "preis": 0.17,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 0.19,
-      "supermarkt": "Netto"
-    }
-  ],
-  "mehl": [
-    {
-      "preis": 0.45,
       "supermarkt": "Aldi Süd"
     },
     {
-      "preis": 0.45,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 0.49,
-      "supermarkt": "Penny"
+      "preis": 0.2,
+      "supermarkt": "Edeka"
     }
   ],
-  "zucker": [
-    {
-      "preis": 0.79,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 0.79,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 0.85,
-      "supermarkt": "Netto"
-    }
-  ],
-  "kaffee": [
-    {
-      "preis": 4.99,
-      "supermarkt": "Penny"
-    },
-    {
-      "preis": 5.19,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 5.29,
-      "supermarkt": "Lidl"
-    }
-  ],
-  "schokolade": [
-    {
-      "preis": 1.1,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 1.15,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 1.19,
-      "supermarkt": "Penny"
-    }
-  ],
-  "chips": [
-    {
-      "preis": 1.29,
-      "supermarkt": "Netto"
-    },
-    {
-      "preis": 1.35,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 1.39,
-      "supermarkt": "Penny"
-    }
-  ],
-  "cola": [
+  "toastbrot": [
     {
       "preis": 1.19,
       "supermarkt": "Penny"
@@ -346,10 +290,248 @@
     },
     {
       "preis": 1.29,
-      "supermarkt": "Lidl"
+      "supermarkt": "Kaufland"
     }
   ],
-  "mineralwasser": [
+  "pizza": [
+    {
+      "preis": 1.99,
+      "supermarkt": "Lidl"
+    },
+    {
+      "preis": 2.19,
+      "supermarkt": "Aldi Süd"
+    },
+    {
+      "preis": 2.49,
+      "supermarkt": "Rewe"
+    }
+  ],
+  "eis": [
+    {
+      "preis": 2.29,
+      "supermarkt": "Aldi Süd"
+    },
+    {
+      "preis": 2.49,
+      "supermarkt": "Kaufland"
+    },
+    {
+      "preis": 2.79,
+      "supermarkt": "Edeka"
+    }
+  ],
+  "pommes": [
+    {
+      "preis": 1.29,
+      "supermarkt": "Penny"
+    },
+    {
+      "preis": 1.35,
+      "supermarkt": "Lidl"
+    },
+    {
+      "preis": 1.49,
+      "supermarkt": "Netto"
+    }
+  ],
+  "schokolade": [
+    {
+      "preis": 1.19,
+      "supermarkt": "Aldi Süd"
+    },
+    {
+      "preis": 1.19,
+      "supermarkt": "Lidl"
+    },
+    {
+      "preis": 1.29,
+      "supermarkt": "Kaufland"
+    }
+  ],
+  "gummibärchen": [
+    {
+      "preis": 0.99,
+      "supermarkt": "Penny"
+    },
+    {
+      "preis": 1.05,
+      "supermarkt": "Netto"
+    },
+    {
+      "preis": 1.15,
+      "supermarkt": "Rewe"
+    }
+  ],
+  "chips": [
+    {
+      "preis": 1.39,
+      "supermarkt": "Lidl"
+    },
+    {
+      "preis": 1.49,
+      "supermarkt": "Aldi Süd"
+    },
+    {
+      "preis": 1.69,
+      "supermarkt": "Edeka"
+    }
+  ],
+  "kekse": [
+    {
+      "preis": 1.29,
+      "supermarkt": "Kaufland"
+    },
+    {
+      "preis": 1.35,
+      "supermarkt": "Penny"
+    },
+    {
+      "preis": 1.45,
+      "supermarkt": "Rewe"
+    }
+  ],
+  "shampoo": [
+    {
+      "preis": 1.55,
+      "supermarkt": "Lidl"
+    },
+    {
+      "preis": 1.65,
+      "supermarkt": "Aldi Süd"
+    },
+    {
+      "preis": 1.79,
+      "supermarkt": "Edeka"
+    }
+  ],
+  "duschgel": [
+    {
+      "preis": 0.95,
+      "supermarkt": "Penny"
+    },
+    {
+      "preis": 0.99,
+      "supermarkt": "Netto"
+    },
+    {
+      "preis": 1.15,
+      "supermarkt": "Kaufland"
+    }
+  ],
+  "zahnpasta": [
+    {
+      "preis": 0.95,
+      "supermarkt": "Aldi Süd"
+    },
+    {
+      "preis": 0.99,
+      "supermarkt": "Lidl"
+    },
+    {
+      "preis": 1.1,
+      "supermarkt": "Rewe"
+    }
+  ],
+  "klopapier": [
+    {
+      "preis": 3.99,
+      "supermarkt": "Lidl"
+    },
+    {
+      "preis": 4.19,
+      "supermarkt": "Aldi Süd"
+    },
+    {
+      "preis": 4.49,
+      "supermarkt": "Kaufland"
+    }
+  ],
+  "küchenrolle": [
+    {
+      "preis": 1.99,
+      "supermarkt": "Penny"
+    },
+    {
+      "preis": 2.19,
+      "supermarkt": "Netto"
+    },
+    {
+      "preis": 2.29,
+      "supermarkt": "Edeka"
+    }
+  ],
+  "waschmittel": [
+    {
+      "preis": 3.95,
+      "supermarkt": "Lidl"
+    },
+    {
+      "preis": 4.25,
+      "supermarkt": "Aldi Süd"
+    },
+    {
+      "preis": 4.79,
+      "supermarkt": "Kaufland"
+    }
+  ],
+  "spülmittel": [
+    {
+      "preis": 1.15,
+      "supermarkt": "Penny"
+    },
+    {
+      "preis": 1.19,
+      "supermarkt": "Netto"
+    },
+    {
+      "preis": 1.29,
+      "supermarkt": "Rewe"
+    }
+  ],
+  "kaffee": [
+    {
+      "preis": 5.49,
+      "supermarkt": "Aldi Süd"
+    },
+    {
+      "preis": 5.69,
+      "supermarkt": "Lidl"
+    },
+    {
+      "preis": 5.99,
+      "supermarkt": "Kaufland"
+    }
+  ],
+  "espresso": [
+    {
+      "preis": 6.29,
+      "supermarkt": "Lidl"
+    },
+    {
+      "preis": 6.49,
+      "supermarkt": "Penny"
+    },
+    {
+      "preis": 6.99,
+      "supermarkt": "Edeka"
+    }
+  ],
+  "tee": [
+    {
+      "preis": 1.29,
+      "supermarkt": "Netto"
+    },
+    {
+      "preis": 1.35,
+      "supermarkt": "Kaufland"
+    },
+    {
+      "preis": 1.45,
+      "supermarkt": "Rewe"
+    }
+  ],
+  "wasser": [
     {
       "preis": 0.25,
       "supermarkt": "Aldi Süd"
@@ -359,8 +541,22 @@
       "supermarkt": "Lidl"
     },
     {
-      "preis": 0.29,
+      "preis": 0.3,
       "supermarkt": "Penny"
+    }
+  ],
+  "cola": [
+    {
+      "preis": 1.19,
+      "supermarkt": "Penny"
+    },
+    {
+      "preis": 1.25,
+      "supermarkt": "Lidl"
+    },
+    {
+      "preis": 1.35,
+      "supermarkt": "Aldi Süd"
     }
   ],
   "orangensaft": [
@@ -369,26 +565,68 @@
       "supermarkt": "Lidl"
     },
     {
-      "preis": 1.55,
+      "preis": 1.59,
       "supermarkt": "Aldi Süd"
     },
     {
-      "preis": 1.59,
-      "supermarkt": "Netto"
+      "preis": 1.69,
+      "supermarkt": "Kaufland"
     }
   ],
   "apfelsaft": [
     {
       "preis": 1.39,
-      "supermarkt": "Aldi Süd"
+      "supermarkt": "Penny"
     },
     {
       "preis": 1.45,
+      "supermarkt": "Netto"
+    },
+    {
+      "preis": 1.59,
+      "supermarkt": "Rewe"
+    }
+  ],
+  "bier": [
+    {
+      "preis": 10.99,
+      "supermarkt": "Kaufland"
+    },
+    {
+      "preis": 11.49,
       "supermarkt": "Lidl"
     },
     {
-      "preis": 1.49,
+      "preis": 11.99,
+      "supermarkt": "Edeka"
+    }
+  ],
+  "rotwein": [
+    {
+      "preis": 3.49,
+      "supermarkt": "Aldi Süd"
+    },
+    {
+      "preis": 3.79,
       "supermarkt": "Penny"
+    },
+    {
+      "preis": 3.99,
+      "supermarkt": "Rewe"
+    }
+  ],
+  "weißwein": [
+    {
+      "preis": 3.29,
+      "supermarkt": "Lidl"
+    },
+    {
+      "preis": 3.49,
+      "supermarkt": "Kaufland"
+    },
+    {
+      "preis": 3.89,
+      "supermarkt": "Edeka"
     }
   ],
   "nudeln": [
@@ -402,1001 +640,203 @@
     },
     {
       "preis": 0.85,
-      "supermarkt": "Netto"
+      "supermarkt": "Penny"
     }
   ],
   "reis": [
     {
-      "preis": 1.19,
+      "preis": 1.39,
+      "supermarkt": "Netto"
+    },
+    {
+      "preis": 1.45,
+      "supermarkt": "Kaufland"
+    },
+    {
+      "preis": 1.49,
+      "supermarkt": "Rewe"
+    }
+  ],
+  "mehl": [
+    {
+      "preis": 0.65,
+      "supermarkt": "Aldi Süd"
+    },
+    {
+      "preis": 0.65,
       "supermarkt": "Lidl"
     },
     {
-      "preis": 1.25,
-      "supermarkt": "Aldi Süd"
-    },
+      "preis": 0.69,
+      "supermarkt": "Penny"
+    }
+  ],
+  "zucker": [
     {
       "preis": 1.29,
       "supermarkt": "Kaufland"
-    }
-  ],
-  "tiefkühlpizza": [
-    {
-      "preis": 1.99,
-      "supermarkt": "Penny"
     },
-    {
-      "preis": 2.09,
-      "supermarkt": "Netto"
-    },
-    {
-      "preis": 2.19,
-      "supermarkt": "Lidl"
-    }
-  ],
-  "eis": [
-    {
-      "preis": 2.29,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 2.39,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 2.49,
-      "supermarkt": "Penny"
-    }
-  ],
-  "gemüsemischung": [
-    {
-      "preis": 1.19,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 1.25,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 1.29,
-      "supermarkt": "Netto"
-    }
-  ],
-  "shampoo": [
     {
       "preis": 1.35,
-      "supermarkt": "Penny"
+      "supermarkt": "Netto"
     },
     {
       "preis": 1.39,
-      "supermarkt": "Rossmann"
-    },
-    {
-      "preis": 1.45,
-      "supermarkt": "Lidl"
+      "supermarkt": "Edeka"
     }
   ],
-  "duschgel": [
-    {
-      "preis": 0.95,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 0.99,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 1.05,
-      "supermarkt": "Penny"
-    }
-  ],
-  "zahnpasta": [
-    {
-      "preis": 0.85,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 0.89,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 0.95,
-      "supermarkt": "Netto"
-    }
-  ],
-  "toilettenpapier": [
-    {
-      "preis": 3.49,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 3.49,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 3.69,
-      "supermarkt": "Netto"
-    }
-  ],
-  "küchenrolle": [
-    {
-      "preis": 1.99,
-      "supermarkt": "Netto"
-    },
-    {
-      "preis": 2.05,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 2.09,
-      "supermarkt": "Penny"
-    }
-  ],
-  "waschmittel": [
-    {
-      "preis": 3.99,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 4.19,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 4.49,
-      "supermarkt": "Penny"
-    }
-  ],
-  "spülmittel": [
-    {
-      "preis": 0.95,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 0.99,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 1.05,
-      "supermarkt": "Netto"
-    }
-  ],
-  "marmelade": [
-    {
-      "preis": 1.49,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 1.55,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 1.59,
-      "supermarkt": "Penny"
-    }
-  ],
-  "honig": [
-    {
-      "preis": 2.99,
-      "supermarkt": "Netto"
-    },
-    {
-      "preis": 3.09,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 3.19,
-      "supermarkt": "Aldi Süd"
-    }
-  ],
-  "müsli": [
-    {
-      "preis": 2.19,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 2.25,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 2.29,
-      "supermarkt": "Penny"
-    }
-  ],
-  "haferflocken": [
-    {
-      "preis": 0.79,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 0.79,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 0.85,
-      "supermarkt": "Netto"
-    }
-  ],
-  "ketchup": [
-    {
-      "preis": 1.69,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 1.75,
-      "supermarkt": "Aldi Süd"
-    },
+  "speiseöl": [
     {
       "preis": 1.79,
+      "supermarkt": "Lidl"
+    },
+    {
+      "preis": 1.89,
+      "supermarkt": "Aldi Süd"
+    },
+    {
+      "preis": 1.99,
       "supermarkt": "Penny"
-    }
-  ],
-  "mayonnaise": [
-    {
-      "preis": 1.39,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 1.45,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 1.49,
-      "supermarkt": "Netto"
-    }
-  ],
-  "senf": [
-    {
-      "preis": 0.75,
-      "supermarkt": "Netto"
-    },
-    {
-      "preis": 0.79,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 0.85,
-      "supermarkt": "Lidl"
     }
   ],
   "olivenöl": [
-    {
-      "preis": 5.99,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 6.19,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 6.49,
-      "supermarkt": "Kaufland"
-    }
-  ],
-  "sonnenblumenöl": [
-    {
-      "preis": 1.79,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 1.79,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 1.89,
-      "supermarkt": "Penny"
-    }
-  ],
-  "essig": [
-    {
-      "preis": 0.65,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 0.69,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 0.75,
-      "supermarkt": "Netto"
-    }
-  ],
-  "thunfisch": [
-    {
-      "preis": 1.49,
-      "supermarkt": "Netto"
-    },
-    {
-      "preis": 1.55,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 1.59,
-      "supermarkt": "Lidl"
-    }
-  ],
-  "backpulver": [
-    {
-      "preis": 0.15,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 0.15,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 0.19,
-      "supermarkt": "Penny"
-    }
-  ],
-  "hefe": [
-    {
-      "preis": 0.25,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 0.25,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 0.29,
-      "supermarkt": "Netto"
-    }
-  ],
-  "kartoffeln": [
-    {
-      "preis": 2.99,
-      "supermarkt": "Kaufland"
-    },
-    {
-      "preis": 3.19,
-      "supermarkt": "Rewe"
-    },
-    {
-      "preis": 3.29,
-      "supermarkt": "Edeka"
-    }
-  ],
-  "zwiebeln": [
-    {
-      "preis": 1.19,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 1.25,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 1.29,
-      "supermarkt": "Penny"
-    }
-  ],
-  "knoblauch": [
-    {
-      "preis": 0.59,
-      "supermarkt": "Netto"
-    },
-    {
-      "preis": 0.65,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 0.69,
-      "supermarkt": "Lidl"
-    }
-  ],
-  "paprika": [
-    {
-      "preis": 2.49,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 2.59,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 2.69,
-      "supermarkt": "Netto"
-    }
-  ],
-  "karotten": [
-    {
-      "preis": 1.19,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 1.25,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 1.29,
-      "supermarkt": "Kaufland"
-    }
-  ],
-  "salat": [
-    {
-      "preis": 0.99,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 0.99,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 1.09,
-      "supermarkt": "Netto"
-    }
-  ],
-  "champignons": [
-    {
-      "preis": 1.49,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 1.55,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 1.59,
-      "supermarkt": "Penny"
-    }
-  ],
-  "zucchini": [
-    {
-      "preis": 1.79,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 1.89,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 1.99,
-      "supermarkt": "Netto"
-    }
-  ],
-  "birnen": [
-    {
-      "preis": 2.29,
-      "supermarkt": "Kaufland"
-    },
-    {
-      "preis": 2.39,
-      "supermarkt": "Rewe"
-    },
-    {
-      "preis": 2.49,
-      "supermarkt": "Edeka"
-    }
-  ],
-  "trauben": [
-    {
-      "preis": 2.99,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 3.09,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 3.19,
-      "supermarkt": "Netto"
-    }
-  ],
-  "erdbeeren": [
-    {
-      "preis": 2.99,
-      "supermarkt": "Penny"
-    },
-    {
-      "preis": 3.19,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 3.29,
-      "supermarkt": "Aldi Süd"
-    }
-  ],
-  "himbeeren": [
-    {
-      "preis": 1.99,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 2.09,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 2.19,
-      "supermarkt": "Netto"
-    }
-  ],
-  "heidelbeeren": [
-    {
-      "preis": 2.29,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 2.39,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 2.49,
-      "supermarkt": "Penny"
-    }
-  ],
-  "zitronen": [
-    {
-      "preis": 1.19,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 1.25,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 1.29,
-      "supermarkt": "Netto"
-    }
-  ],
-  "orangen": [
-    {
-      "preis": 1.99,
-      "supermarkt": "Kaufland"
-    },
-    {
-      "preis": 2.09,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 2.19,
-      "supermarkt": "Aldi Süd"
-    }
-  ],
-  "schlafsack": [
-    {
-      "preis": 19.99,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 21.99,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 24.99,
-      "supermarkt": "Kaufland"
-    }
-  ],
-  "messgerät": [
-    {
-      "preis": 9.99,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 11.99,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 12.99,
-      "supermarkt": "Netto"
-    }
-  ],
-  "raclette-käse": [
-    {
-      "preis": 2.29,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 2.49,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 2.69,
-      "supermarkt": "Kaufland"
-    }
-  ],
-  "lego star wars": [
-    {
-      "preis": 29.99,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 32.99,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 34.99,
-      "supermarkt": "Kaufland"
-    }
-  ],
-  "airfryer": [
-    {
-      "preis": 59.0,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 64.0,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 69.0,
-      "supermarkt": "Kaufland"
-    }
-  ],
-  "saugroboter": [
-    {
-      "preis": 129.0,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 139.0,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 149.0,
-      "supermarkt": "Netto"
-    }
-  ],
-  "lte-tablet": [
-    {
-      "preis": 79.99,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 89.99,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 99.99,
-      "supermarkt": "Netto"
-    }
-  ],
-  "bettdecken": [
-    {
-      "preis": 14.99,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 16.99,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 18.99,
-      "supermarkt": "Penny"
-    }
-  ],
-  "thermomix-alternative": [
-    {
-      "preis": 199.0,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 219.0,
-      "supermarkt": "Kaufland"
-    },
-    {
-      "preis": 229.0,
-      "supermarkt": "Aldi Süd"
-    }
-  ],
-  "nordmanntanne": [
-    {
-      "preis": 19.99,
-      "supermarkt": "Kaufland"
-    },
-    {
-      "preis": 21.99,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 22.99,
-      "supermarkt": "Lidl"
-    }
-  ],
-  "akku-rasenmäher": [
-    {
-      "preis": 89.0,
-      "supermarkt": "Netto"
-    },
-    {
-      "preis": 99.0,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 109.0,
-      "supermarkt": "Aldi Süd"
-    }
-  ],
-  "kaffeevollautomat": [
-    {
-      "preis": 229.0,
-      "supermarkt": "Penny"
-    },
-    {
-      "preis": 249.0,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 259.0,
-      "supermarkt": "Aldi Süd"
-    }
-  ],
-  "jbl-soundbar": [
-    {
-      "preis": 99.0,
-      "supermarkt": "Penny"
-    },
-    {
-      "preis": 109.0,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 119.0,
-      "supermarkt": "Netto"
-    }
-  ],
-  "toniebox": [
-    {
-      "preis": 69.99,
-      "supermarkt": "Penny"
-    },
-    {
-      "preis": 74.99,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 79.99,
-      "supermarkt": "Aldi Süd"
-    }
-  ],
-  "werkzeug": [
-    {
-      "preis": 19.99,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 21.99,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 24.99,
-      "supermarkt": "Netto"
-    }
-  ],
-  "reiniger": [
-    {
-      "preis": 1.29,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 1.35,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 1.39,
-      "supermarkt": "Penny"
-    }
-  ],
-  "gta 6": [
-    {
-      "preis": 69.99,
-      "supermarkt": "Edeka"
-    },
-    {
-      "preis": 69.99,
-      "supermarkt": "Kaufland"
-    },
-    {
-      "preis": 74.99,
-      "supermarkt": "Rewe"
-    }
-  ],
-  "schinken": [
-    {
-      "preis": 1.69,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 1.75,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 1.79,
-      "supermarkt": "Penny"
-    }
-  ],
-  "salami": [
-    {
-      "preis": 1.49,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 1.55,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 1.59,
-      "supermarkt": "Netto"
-    }
-  ],
-  "leberwurst": [
-    {
-      "preis": 0.99,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 1.05,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 1.09,
-      "supermarkt": "Penny"
-    }
-  ],
-  "quark": [
-    {
-      "preis": 1.15,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 1.15,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 1.19,
-      "supermarkt": "Netto"
-    }
-  ],
-  "sahne": [
-    {
-      "preis": 0.89,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 0.89,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 0.95,
-      "supermarkt": "Penny"
-    }
-  ],
-  "schmand": [
-    {
-      "preis": 0.79,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 0.79,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 0.85,
-      "supermarkt": "Netto"
-    }
-  ],
-  "mozzarella": [
-    {
-      "preis": 0.89,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 0.89,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 0.95,
-      "supermarkt": "Penny"
-    }
-  ],
-  "feta": [
-    {
-      "preis": 1.79,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 1.85,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 1.89,
-      "supermarkt": "Netto"
-    }
-  ],
-  "camembert": [
-    {
-      "preis": 1.39,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 1.45,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 1.49,
-      "supermarkt": "Penny"
-    }
-  ],
-  "parmesan": [
-    {
-      "preis": 2.49,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 2.59,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 2.69,
-      "supermarkt": "Netto"
-    }
-  ],
-  "hackepeter": [
-    {
-      "preis": 2.19,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 2.29,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 2.39,
-      "supermarkt": "Penny"
-    }
-  ],
-  "bacon": [
-    {
-      "preis": 1.49,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 1.55,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 1.59,
-      "supermarkt": "Penny"
-    }
-  ],
-  "bratwurst": [
-    {
-      "preis": 2.79,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 2.89,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 2.99,
-      "supermarkt": "Kaufland"
-    }
-  ],
-  "hähnchenbrust": [
-    {
-      "preis": 5.99,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 6.19,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 6.49,
-      "supermarkt": "Netto"
-    }
-  ],
-  "pute": [
-    {
-      "preis": 5.79,
-      "supermarkt": "Lidl"
-    },
     {
       "preis": 5.99,
       "supermarkt": "Aldi Süd"
     },
     {
       "preis": 6.29,
+      "supermarkt": "Kaufland"
+    },
+    {
+      "preis": 6.79,
+      "supermarkt": "Rewe"
+    }
+  ],
+  "essig": [
+    {
+      "preis": 0.65,
+      "supermarkt": "Penny"
+    },
+    {
+      "preis": 0.69,
       "supermarkt": "Netto"
+    },
+    {
+      "preis": 0.75,
+      "supermarkt": "Edeka"
+    }
+  ],
+  "ketchup": [
+    {
+      "preis": 1.49,
+      "supermarkt": "Lidl"
+    },
+    {
+      "preis": 1.59,
+      "supermarkt": "Aldi Süd"
+    },
+    {
+      "preis": 1.75,
+      "supermarkt": "Kaufland"
+    }
+  ],
+  "mayonnaise": [
+    {
+      "preis": 1.39,
+      "supermarkt": "Penny"
+    },
+    {
+      "preis": 1.45,
+      "supermarkt": "Netto"
+    },
+    {
+      "preis": 1.59,
+      "supermarkt": "Rewe"
+    }
+  ],
+  "senf": [
+    {
+      "preis": 0.85,
+      "supermarkt": "Aldi Süd"
+    },
+    {
+      "preis": 0.89,
+      "supermarkt": "Lidl"
+    },
+    {
+      "preis": 0.99,
+      "supermarkt": "Edeka"
+    }
+  ],
+  "marmelade": [
+    {
+      "preis": 1.59,
+      "supermarkt": "Kaufland"
+    },
+    {
+      "preis": 1.69,
+      "supermarkt": "Penny"
+    },
+    {
+      "preis": 1.79,
+      "supermarkt": "Rewe"
+    }
+  ],
+  "honig": [
+    {
+      "preis": 2.99,
+      "supermarkt": "Aldi Süd"
+    },
+    {
+      "preis": 3.19,
+      "supermarkt": "Lidl"
+    },
+    {
+      "preis": 3.49,
+      "supermarkt": "Edeka"
+    }
+  ],
+  "müsli": [
+    {
+      "preis": 2.19,
+      "supermarkt": "Netto"
+    },
+    {
+      "preis": 2.29,
+      "supermarkt": "Kaufland"
+    },
+    {
+      "preis": 2.49,
+      "supermarkt": "Rewe"
+    }
+  ],
+  "haferflocken": [
+    {
+      "preis": 0.89,
+      "supermarkt": "Aldi Süd"
+    },
+    {
+      "preis": 0.89,
+      "supermarkt": "Lidl"
+    },
+    {
+      "preis": 0.95,
+      "supermarkt": "Penny"
+    }
+  ],
+  "thunfisch": [
+    {
+      "preis": 1.69,
+      "supermarkt": "Lidl"
+    },
+    {
+      "preis": 1.75,
+      "supermarkt": "Aldi Süd"
+    },
+    {
+      "preis": 1.89,
+      "supermarkt": "Kaufland"
     }
   ],
   "lachs": [
@@ -1409,123 +849,221 @@
       "supermarkt": "Lidl"
     },
     {
-      "preis": 4.39,
-      "supermarkt": "Netto"
+      "preis": 4.59,
+      "supermarkt": "Rewe"
     }
   ],
-  "garnelen": [
-    {
-      "preis": 4.99,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 5.19,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 5.49,
-      "supermarkt": "Kaufland"
-    }
-  ],
-  "hering": [
+  "salami": [
     {
       "preis": 1.59,
-      "supermarkt": "Aldi Süd"
+      "supermarkt": "Penny"
     },
     {
       "preis": 1.65,
+      "supermarkt": "Netto"
+    },
+    {
+      "preis": 1.79,
+      "supermarkt": "Edeka"
+    }
+  ],
+  "schinken": [
+    {
+      "preis": 1.79,
       "supermarkt": "Lidl"
     },
     {
-      "preis": 1.69,
-      "supermarkt": "Netto"
-    }
-  ],
-  "toastbrot": [
-    {
-      "preis": 1.19,
+      "preis": 1.89,
       "supermarkt": "Aldi Süd"
     },
     {
+      "preis": 1.99,
+      "supermarkt": "Kaufland"
+    }
+  ],
+  "leberwurst": [
+    {
       "preis": 1.19,
-      "supermarkt": "Lidl"
+      "supermarkt": "Penny"
     },
     {
       "preis": 1.25,
+      "supermarkt": "Netto"
+    },
+    {
+      "preis": 1.35,
+      "supermarkt": "Rewe"
+    }
+  ],
+  "hähnchenbrust": [
+    {
+      "preis": 6.99,
+      "supermarkt": "Lidl"
+    },
+    {
+      "preis": 7.29,
+      "supermarkt": "Aldi Süd"
+    },
+    {
+      "preis": 7.79,
+      "supermarkt": "Kaufland"
+    }
+  ],
+  "putenschnitzel": [
+    {
+      "preis": 7.49,
+      "supermarkt": "Kaufland"
+    },
+    {
+      "preis": 7.89,
+      "supermarkt": "Netto"
+    },
+    {
+      "preis": 8.29,
+      "supermarkt": "Edeka"
+    }
+  ],
+  "rindersteak": [
+    {
+      "preis": 9.99,
+      "supermarkt": "Aldi Süd"
+    },
+    {
+      "preis": 10.49,
+      "supermarkt": "Lidl"
+    },
+    {
+      "preis": 11.49,
+      "supermarkt": "Rewe"
+    }
+  ],
+  "hackepeter": [
+    {
+      "preis": 4.29,
+      "supermarkt": "Penny"
+    },
+    {
+      "preis": 4.49,
+      "supermarkt": "Kaufland"
+    },
+    {
+      "preis": 4.79,
+      "supermarkt": "Edeka"
+    }
+  ],
+  "birnen": [
+    {
+      "preis": 2.19,
+      "supermarkt": "Kaufland"
+    },
+    {
+      "preis": 2.29,
+      "supermarkt": "Aldi Süd"
+    },
+    {
+      "preis": 2.49,
+      "supermarkt": "Rewe"
+    }
+  ],
+  "trauben": [
+    {
+      "preis": 2.99,
+      "supermarkt": "Lidl"
+    },
+    {
+      "preis": 3.19,
+      "supermarkt": "Netto"
+    },
+    {
+      "preis": 3.49,
+      "supermarkt": "Edeka"
+    }
+  ],
+  "erdbeeren": [
+    {
+      "preis": 2.99,
+      "supermarkt": "Aldi Süd"
+    },
+    {
+      "preis": 3.29,
+      "supermarkt": "Lidl"
+    },
+    {
+      "preis": 3.79,
+      "supermarkt": "Rewe"
+    }
+  ],
+  "himbeeren": [
+    {
+      "preis": 2.49,
+      "supermarkt": "Penny"
+    },
+    {
+      "preis": 2.69,
+      "supermarkt": "Kaufland"
+    },
+    {
+      "preis": 2.99,
+      "supermarkt": "Edeka"
+    }
+  ],
+  "blauschimmelkäse": [
+    {
+      "preis": 1.89,
+      "supermarkt": "Lidl"
+    },
+    {
+      "preis": 1.99,
+      "supermarkt": "Aldi Süd"
+    },
+    {
+      "preis": 2.19,
+      "supermarkt": "Rewe"
+    }
+  ],
+  "gouda": [
+    {
+      "preis": 2.49,
+      "supermarkt": "Aldi Süd"
+    },
+    {
+      "preis": 2.49,
+      "supermarkt": "Lidl"
+    },
+    {
+      "preis": 2.69,
       "supermarkt": "Penny"
     }
   ],
-  "vollkornbrot": [
+  "mozzarella": [
     {
-      "preis": 1.39,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 1.45,
+      "preis": 0.89,
       "supermarkt": "Lidl"
     },
-    {
-      "preis": 1.49,
-      "supermarkt": "Penny"
-    }
-  ],
-  "knäckebrot": [
-    {
-      "preis": 0.99,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 0.99,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 1.05,
-      "supermarkt": "Netto"
-    }
-  ],
-  "croissant": [
-    {
-      "preis": 0.45,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 0.49,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 0.55,
-      "supermarkt": "Netto"
-    }
-  ],
-  "laugenstange": [
-    {
-      "preis": 0.39,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 0.45,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 0.49,
-      "supermarkt": "Netto"
-    }
-  ],
-  "donuts": [
     {
       "preis": 0.89,
       "supermarkt": "Aldi Süd"
     },
     {
       "preis": 0.95,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 0.99,
-      "supermarkt": "Penny"
+      "supermarkt": "Netto"
     }
   ],
-  "keks": [
+  "feta": [
+    {
+      "preis": 1.99,
+      "supermarkt": "Kaufland"
+    },
+    {
+      "preis": 2.09,
+      "supermarkt": "Penny"
+    },
+    {
+      "preis": 2.29,
+      "supermarkt": "Rewe"
+    }
+  ],
+  "frischkäse": [
     {
       "preis": 1.19,
       "supermarkt": "Aldi Süd"
@@ -1535,97 +1073,237 @@
       "supermarkt": "Lidl"
     },
     {
-      "preis": 1.29,
-      "supermarkt": "Penny"
+      "preis": 1.35,
+      "supermarkt": "Edeka"
     }
   ],
-  "gummibärchen": [
+  "sahne": [
+    {
+      "preis": 0.95,
+      "supermarkt": "Penny"
+    },
     {
       "preis": 0.99,
-      "supermarkt": "Aldi Süd"
+      "supermarkt": "Netto"
     },
     {
       "preis": 1.05,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 1.09,
-      "supermarkt": "Penny"
+      "supermarkt": "Aldi Süd"
     }
   ],
-  "bonbons": [
+  "saure sahne": [
     {
       "preis": 0.79,
-      "supermarkt": "Aldi Süd"
+      "supermarkt": "Lidl"
     },
     {
       "preis": 0.85,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 0.89,
-      "supermarkt": "Penny"
-    }
-  ],
-  "cracker": [
-    {
-      "preis": 1.29,
       "supermarkt": "Aldi Süd"
     },
     {
-      "preis": 1.35,
+      "preis": 0.89,
+      "supermarkt": "Kaufland"
+    }
+  ],
+  "schmand": [
+    {
+      "preis": 0.89,
+      "supermarkt": "Penny"
+    },
+    {
+      "preis": 0.95,
+      "supermarkt": "Netto"
+    },
+    {
+      "preis": 0.99,
+      "supermarkt": "Rewe"
+    }
+  ],
+  "kefir": [
+    {
+      "preis": 1.09,
+      "supermarkt": "Kaufland"
+    },
+    {
+      "preis": 1.15,
+      "supermarkt": "Aldi Süd"
+    },
+    {
+      "preis": 1.25,
+      "supermarkt": "Edeka"
+    }
+  ],
+  "buttermilch": [
+    {
+      "preis": 0.79,
       "supermarkt": "Lidl"
     },
     {
-      "preis": 1.39,
+      "preis": 0.85,
+      "supermarkt": "Penny"
+    },
+    {
+      "preis": 0.89,
       "supermarkt": "Netto"
     }
   ],
-  "salzstangen": [
+  "knäckebrot": [
+    {
+      "preis": 1.15,
+      "supermarkt": "Aldi Süd"
+    },
+    {
+      "preis": 1.19,
+      "supermarkt": "Kaufland"
+    },
+    {
+      "preis": 1.29,
+      "supermarkt": "Rewe"
+    }
+  ],
+  "zwieback": [
+    {
+      "preis": 1.29,
+      "supermarkt": "Penny"
+    },
+    {
+      "preis": 1.35,
+      "supermarkt": "Netto"
+    },
+    {
+      "preis": 1.45,
+      "supermarkt": "Edeka"
+    }
+  ],
+  "croissant": [
+    {
+      "preis": 0.49,
+      "supermarkt": "Lidl"
+    },
     {
       "preis": 0.55,
       "supermarkt": "Aldi Süd"
     },
     {
       "preis": 0.59,
+      "supermarkt": "Kaufland"
+    }
+  ],
+  "baguette": [
+    {
+      "preis": 0.99,
+      "supermarkt": "Kaufland"
+    },
+    {
+      "preis": 1.05,
       "supermarkt": "Lidl"
     },
     {
-      "preis": 0.65,
-      "supermarkt": "Penny"
+      "preis": 1.15,
+      "supermarkt": "Rewe"
     }
   ],
-  "popcorn": [
+  "schokobrötchen": [
     {
-      "preis": 0.89,
+      "preis": 1.29,
+      "supermarkt": "Penny"
+    },
+    {
+      "preis": 1.35,
+      "supermarkt": "Netto"
+    },
+    {
+      "preis": 1.49,
+      "supermarkt": "Edeka"
+    }
+  ],
+  "fertiggericht": [
+    {
+      "preis": 2.29,
+      "supermarkt": "Lidl"
+    },
+    {
+      "preis": 2.49,
       "supermarkt": "Aldi Süd"
     },
     {
-      "preis": 0.95,
+      "preis": 2.79,
+      "supermarkt": "Rewe"
+    }
+  ],
+  "suppe": [
+    {
+      "preis": 1.49,
+      "supermarkt": "Kaufland"
+    },
+    {
+      "preis": 1.59,
+      "supermarkt": "Penny"
+    },
+    {
+      "preis": 1.69,
+      "supermarkt": "Netto"
+    }
+  ],
+  "ravioli": [
+    {
+      "preis": 1.39,
+      "supermarkt": "Aldi Süd"
+    },
+    {
+      "preis": 1.39,
       "supermarkt": "Lidl"
     },
     {
-      "preis": 0.99,
-      "supermarkt": "Penny"
+      "preis": 1.49,
+      "supermarkt": "Kaufland"
     }
   ],
-  "energydrink": [
+  "bohnen": [
+    {
+      "preis": 0.89,
+      "supermarkt": "Penny"
+    },
+    {
+      "preis": 0.95,
+      "supermarkt": "Netto"
+    },
+    {
+      "preis": 0.99,
+      "supermarkt": "Rewe"
+    }
+  ],
+  "erbsen": [
+    {
+      "preis": 0.89,
+      "supermarkt": "Lidl"
+    },
+    {
+      "preis": 0.95,
+      "supermarkt": "Aldi Süd"
+    },
+    {
+      "preis": 0.99,
+      "supermarkt": "Kaufland"
+    }
+  ],
+  "mais": [
+    {
+      "preis": 0.79,
+      "supermarkt": "Penny"
+    },
     {
       "preis": 0.85,
       "supermarkt": "Netto"
     },
     {
       "preis": 0.89,
-      "supermarkt": "Penny"
-    },
-    {
-      "preis": 0.95,
-      "supermarkt": "Lidl"
+      "supermarkt": "Edeka"
     }
   ],
-  "icedose": [
+  "passierte tomaten": [
     {
-      "preis": 0.69,
+      "preis": 0.75,
       "supermarkt": "Aldi Süd"
     },
     {
@@ -1633,120 +1311,274 @@
       "supermarkt": "Lidl"
     },
     {
-      "preis": 0.79,
+      "preis": 0.85,
+      "supermarkt": "Kaufland"
+    }
+  ],
+  "tomatenmark": [
+    {
+      "preis": 0.59,
+      "supermarkt": "Penny"
+    },
+    {
+      "preis": 0.65,
       "supermarkt": "Netto"
+    },
+    {
+      "preis": 0.69,
+      "supermarkt": "Rewe"
     }
   ],
-  "schwarzer tee": [
+  "salz": [
     {
-      "preis": 1.29,
+      "preis": 0.35,
       "supermarkt": "Aldi Süd"
     },
     {
-      "preis": 1.35,
+      "preis": 0.35,
       "supermarkt": "Lidl"
     },
     {
-      "preis": 1.39,
-      "supermarkt": "Penny"
+      "preis": 0.39,
+      "supermarkt": "Kaufland"
     }
   ],
-  "grüner tee": [
+  "pfeffer": [
     {
-      "preis": 1.29,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 1.35,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 1.39,
+      "preis": 0.99,
       "supermarkt": "Penny"
-    }
-  ],
-  "früchtetee": [
+    },
+    {
+      "preis": 1.05,
+      "supermarkt": "Netto"
+    },
     {
       "preis": 1.19,
+      "supermarkt": "Edeka"
+    }
+  ],
+  "paprikapulver": [
+    {
+      "preis": 0.89,
       "supermarkt": "Aldi Süd"
+    },
+    {
+      "preis": 0.95,
+      "supermarkt": "Lidl"
+    },
+    {
+      "preis": 0.99,
+      "supermarkt": "Kaufland"
+    }
+  ],
+  "curry": [
+    {
+      "preis": 0.99,
+      "supermarkt": "Netto"
+    },
+    {
+      "preis": 1.05,
+      "supermarkt": "Penny"
+    },
+    {
+      "preis": 1.15,
+      "supermarkt": "Rewe"
+    }
+  ],
+  "zimt": [
+    {
+      "preis": 0.75,
+      "supermarkt": "Lidl"
+    },
+    {
+      "preis": 0.79,
+      "supermarkt": "Aldi Süd"
+    },
+    {
+      "preis": 0.89,
+      "supermarkt": "Kaufland"
+    }
+  ],
+  "vanillezucker": [
+    {
+      "preis": 0.45,
+      "supermarkt": "Penny"
+    },
+    {
+      "preis": 0.49,
+      "supermarkt": "Netto"
+    },
+    {
+      "preis": 0.55,
+      "supermarkt": "Edeka"
+    }
+  ],
+  "backpulver": [
+    {
+      "preis": 0.45,
+      "supermarkt": "Aldi Süd"
+    },
+    {
+      "preis": 0.45,
+      "supermarkt": "Lidl"
+    },
+    {
+      "preis": 0.49,
+      "supermarkt": "Kaufland"
+    }
+  ],
+  "hefe": [
+    {
+      "preis": 0.2,
+      "supermarkt": "Lidl"
+    },
+    {
+      "preis": 0.2,
+      "supermarkt": "Aldi Süd"
+    },
+    {
+      "preis": 0.25,
+      "supermarkt": "Rewe"
+    }
+  ],
+  "schokoriegel": [
+    {
+      "preis": 0.55,
+      "supermarkt": "Penny"
+    },
+    {
+      "preis": 0.59,
+      "supermarkt": "Netto"
+    },
+    {
+      "preis": 0.65,
+      "supermarkt": "Edeka"
+    }
+  ],
+  "bonbons": [
+    {
+      "preis": 0.95,
+      "supermarkt": "Lidl"
+    },
+    {
+      "preis": 0.99,
+      "supermarkt": "Aldi Süd"
+    },
+    {
+      "preis": 1.09,
+      "supermarkt": "Kaufland"
+    }
+  ],
+  "kaugummi": [
+    {
+      "preis": 1.19,
+      "supermarkt": "Penny"
     },
     {
       "preis": 1.25,
+      "supermarkt": "Netto"
+    },
+    {
+      "preis": 1.35,
+      "supermarkt": "Rewe"
+    }
+  ],
+  "kuchen": [
+    {
+      "preis": 2.49,
+      "supermarkt": "Kaufland"
+    },
+    {
+      "preis": 2.79,
       "supermarkt": "Lidl"
     },
     {
+      "preis": 2.99,
+      "supermarkt": "Rewe"
+    }
+  ],
+  "waffeln": [
+    {
       "preis": 1.29,
+      "supermarkt": "Aldi Süd"
+    },
+    {
+      "preis": 1.35,
       "supermarkt": "Penny"
+    },
+    {
+      "preis": 1.49,
+      "supermarkt": "Edeka"
+    }
+  ],
+  "knuspermüsli": [
+    {
+      "preis": 2.19,
+      "supermarkt": "Lidl"
+    },
+    {
+      "preis": 2.29,
+      "supermarkt": "Aldi Süd"
+    },
+    {
+      "preis": 2.59,
+      "supermarkt": "Rewe"
     }
   ],
   "kakao": [
     {
-      "preis": 1.79,
-      "supermarkt": "Aldi Süd"
+      "preis": 1.69,
+      "supermarkt": "Penny"
     },
     {
-      "preis": 1.85,
-      "supermarkt": "Lidl"
+      "preis": 1.75,
+      "supermarkt": "Netto"
     },
     {
       "preis": 1.89,
-      "supermarkt": "Netto"
+      "supermarkt": "Kaufland"
     }
   ],
   "schokodrink": [
     {
       "preis": 1.19,
-      "supermarkt": "Aldi Süd"
+      "supermarkt": "Lidl"
     },
     {
       "preis": 1.25,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 1.29,
-      "supermarkt": "Penny"
-    }
-  ],
-  "smoothie": [
-    {
-      "preis": 1.49,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 1.55,
       "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 1.59,
-      "supermarkt": "Netto"
-    }
-  ],
-  "gemüsesaft": [
-    {
-      "preis": 1.29,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 1.35,
-      "supermarkt": "Lidl"
     },
     {
       "preis": 1.39,
-      "supermarkt": "Penny"
+      "supermarkt": "Rewe"
     }
   ],
-  "grapefruitsaft": [
+  "energydrink": [
     {
-      "preis": 1.49,
-      "supermarkt": "Aldi Süd"
+      "preis": 0.79,
+      "supermarkt": "Penny"
     },
     {
-      "preis": 1.55,
+      "preis": 0.79,
+      "supermarkt": "Netto"
+    },
+    {
+      "preis": 0.85,
+      "supermarkt": "Aldi Süd"
+    }
+  ],
+  "eistee": [
+    {
+      "preis": 1.09,
       "supermarkt": "Lidl"
     },
     {
-      "preis": 1.59,
-      "supermarkt": "Penny"
+      "preis": 1.15,
+      "supermarkt": "Kaufland"
+    },
+    {
+      "preis": 1.25,
+      "supermarkt": "Rewe"
     }
   ],
   "multivitaminsaft": [
@@ -1756,966 +1588,42 @@
     },
     {
       "preis": 1.45,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 1.49,
       "supermarkt": "Penny"
-    }
-  ],
-  "mehl type 405": [
-    {
-      "preis": 0.45,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 0.45,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 0.49,
-      "supermarkt": "Penny"
-    }
-  ],
-  "mehl type 550": [
-    {
-      "preis": 0.49,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 0.49,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 0.55,
-      "supermarkt": "Penny"
-    }
-  ],
-  "puderzucker": [
-    {
-      "preis": 0.69,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 0.69,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 0.75,
-      "supermarkt": "Penny"
-    }
-  ],
-  "vanillezucker": [
-    {
-      "preis": 0.35,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 0.35,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 0.39,
-      "supermarkt": "Penny"
-    }
-  ],
-  "speisestärke": [
-    {
-      "preis": 0.79,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 0.79,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 0.85,
-      "supermarkt": "Penny"
-    }
-  ],
-  "semmelbrösel": [
-    {
-      "preis": 0.89,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 0.89,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 0.95,
-      "supermarkt": "Penny"
-    }
-  ],
-  "lasagneplatten": [
-    {
-      "preis": 1.19,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 1.25,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 1.29,
-      "supermarkt": "Penny"
-    }
-  ],
-  "spaghetti": [
-    {
-      "preis": 0.79,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 0.79,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 0.85,
-      "supermarkt": "Netto"
-    }
-  ],
-  "penne": [
-    {
-      "preis": 0.79,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 0.79,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 0.85,
-      "supermarkt": "Netto"
-    }
-  ],
-  "fusilli": [
-    {
-      "preis": 0.79,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 0.79,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 0.85,
-      "supermarkt": "Netto"
-    }
-  ],
-  "tomatenmark": [
-    {
-      "preis": 0.69,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 0.69,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 0.75,
-      "supermarkt": "Penny"
-    }
-  ],
-  "passierte tomaten": [
-    {
-      "preis": 0.89,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 0.89,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 0.95,
-      "supermarkt": "Penny"
-    }
-  ],
-  "ststückige tomaten": [
-    {
-      "preis": 0.89,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 0.89,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 0.95,
-      "supermarkt": "Penny"
-    }
-  ],
-  "mais": [
-    {
-      "preis": 0.85,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 0.85,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 0.89,
-      "supermarkt": "Penny"
-    }
-  ],
-  "erbsen": [
-    {
-      "preis": 0.85,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 0.85,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 0.89,
-      "supermarkt": "Penny"
-    }
-  ],
-  "schwarze oliven": [
-    {
-      "preis": 1.39,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 1.45,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 1.49,
-      "supermarkt": "Penny"
-    }
-  ],
-  "grüne oliven": [
-    {
-      "preis": 1.39,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 1.45,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 1.49,
-      "supermarkt": "Penny"
-    }
-  ],
-  "gewürzgurken": [
-    {
-      "preis": 1.29,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 1.35,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 1.39,
-      "supermarkt": "Penny"
-    }
-  ],
-  "rotkohl": [
-    {
-      "preis": 0.89,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 0.89,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 0.95,
-      "supermarkt": "Penny"
-    }
-  ],
-  "sauerkraut": [
-    {
-      "preis": 0.89,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 0.89,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 0.95,
-      "supermarkt": "Penny"
-    }
-  ],
-  "bratöl": [
-    {
-      "preis": 2.19,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 2.25,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 2.29,
-      "supermarkt": "Penny"
-    }
-  ],
-  "balsamico": [
-    {
-      "preis": 1.49,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 1.55,
-      "supermarkt": "Lidl"
     },
     {
       "preis": 1.59,
-      "supermarkt": "Penny"
+      "supermarkt": "Edeka"
     }
   ],
-  "apfelessig": [
-    {
-      "preis": 0.99,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 1.05,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 1.09,
-      "supermarkt": "Penny"
-    }
-  ],
-  "sojasauce": [
-    {
-      "preis": 1.39,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 1.45,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 1.49,
-      "supermarkt": "Penny"
-    }
-  ],
-  "currypulver": [
-    {
-      "preis": 0.89,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 0.89,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 0.95,
-      "supermarkt": "Penny"
-    }
-  ],
-  "paprikapulver": [
-    {
-      "preis": 0.89,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 0.89,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 0.95,
-      "supermarkt": "Penny"
-    }
-  ],
-  "pfeffer schwarz": [
-    {
-      "preis": 0.99,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 0.99,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 1.05,
-      "supermarkt": "Penny"
-    }
-  ],
-  "salz jodiert": [
-    {
-      "preis": 0.45,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 0.45,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 0.49,
-      "supermarkt": "Penny"
-    }
-  ],
-  "oregano": [
-    {
-      "preis": 0.89,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 0.89,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 0.95,
-      "supermarkt": "Penny"
-    }
-  ],
-  "basilikum": [
-    {
-      "preis": 0.89,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 0.89,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 0.95,
-      "supermarkt": "Penny"
-    }
-  ],
-  "zimt": [
-    {
-      "preis": 0.79,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 0.79,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 0.85,
-      "supermarkt": "Penny"
-    }
-  ],
-  "gemüsebrühe": [
-    {
-      "preis": 1.19,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 1.25,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 1.29,
-      "supermarkt": "Penny"
-    }
-  ],
-  "fleischbrühe": [
-    {
-      "preis": 1.19,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 1.25,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 1.29,
-      "supermarkt": "Penny"
-    }
-  ],
-  "knödel": [
-    {
-      "preis": 1.39,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 1.45,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 1.49,
-      "supermarkt": "Penny"
-    }
-  ],
-  "fertigsuppe": [
-    {
-      "preis": 0.99,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 1.05,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 1.09,
-      "supermarkt": "Penny"
-    }
-  ],
-  "fertiggericht": [
-    {
-      "preis": 2.29,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 2.39,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 2.49,
-      "supermarkt": "Penny"
-    }
-  ],
-  "baguette": [
-    {
-      "preis": 1.19,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 1.25,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 1.29,
-      "supermarkt": "Penny"
-    }
-  ],
-  "knoblauchbaguette": [
-    {
-      "preis": 1.49,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 1.55,
-      "supermarkt": "Lidl"
-    },
+  "grapefruitsaft": [
     {
       "preis": 1.59,
-      "supermarkt": "Penny"
-    }
-  ],
-  "tiefkühlfisch": [
-    {
-      "preis": 3.49,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 3.69,
       "supermarkt": "Lidl"
-    },
-    {
-      "preis": 3.89,
-      "supermarkt": "Penny"
-    }
-  ],
-  "fischstäbchen": [
-    {
-      "preis": 2.29,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 2.39,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 2.49,
-      "supermarkt": "Penny"
-    }
-  ],
-  "spinat tiefkühl": [
-    {
-      "preis": 1.19,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 1.25,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 1.29,
-      "supermarkt": "Penny"
-    }
-  ],
-  "beeren tiefkühl": [
-    {
-      "preis": 2.49,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 2.59,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 2.69,
-      "supermarkt": "Penny"
-    }
-  ],
-  "pommes frites": [
-    {
-      "preis": 1.69,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 1.75,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 1.79,
-      "supermarkt": "Penny"
-    }
-  ],
-  "kroketten": [
-    {
-      "preis": 1.79,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 1.85,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 1.89,
-      "supermarkt": "Penny"
-    }
-  ],
-  "waffeln": [
-    {
-      "preis": 1.49,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 1.55,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 1.59,
-      "supermarkt": "Penny"
-    }
-  ],
-  "kuchen tiefkühl": [
-    {
-      "preis": 3.99,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 4.19,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 4.39,
-      "supermarkt": "Penny"
-    }
-  ],
-  "schokoriegel": [
-    {
-      "preis": 0.65,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 0.69,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 0.75,
-      "supermarkt": "Penny"
-    }
-  ],
-  "bonbon": [
-    {
-      "preis": 0.79,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 0.85,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 0.89,
-      "supermarkt": "Penny"
-    }
-  ],
-  "kaugummi": [
-    {
-      "preis": 0.99,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 1.05,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 1.09,
-      "supermarkt": "Penny"
-    }
-  ],
-  "mentholbonbons": [
-    {
-      "preis": 0.79,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 0.85,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 0.89,
-      "supermarkt": "Penny"
-    }
-  ],
-  "bonbons frucht": [
-    {
-      "preis": 0.79,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 0.85,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 0.89,
-      "supermarkt": "Penny"
-    }
-  ],
-  "trinkschokolade": [
-    {
-      "preis": 1.79,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 1.85,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 1.89,
-      "supermarkt": "Penny"
-    }
-  ],
-  "seife": [
-    {
-      "preis": 0.65,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 0.69,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 0.75,
-      "supermarkt": "Penny"
-    }
-  ],
-  "flüssigseife": [
-    {
-      "preis": 0.85,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 0.89,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 0.95,
-      "supermarkt": "Penny"
-    }
-  ],
-  "duschgel herren": [
-    {
-      "preis": 0.95,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 0.99,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 1.05,
-      "supermarkt": "Penny"
-    }
-  ],
-  "duschgel damen": [
-    {
-      "preis": 0.95,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 0.99,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 1.05,
-      "supermarkt": "Penny"
-    }
-  ],
-  "bodylotion": [
-    {
-      "preis": 2.19,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 2.29,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 2.39,
-      "supermarkt": "Penny"
-    }
-  ],
-  "deo roller": [
-    {
-      "preis": 1.19,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 1.25,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 1.29,
-      "supermarkt": "Penny"
-    }
-  ],
-  "deospray": [
-    {
-      "preis": 1.39,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 1.45,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 1.49,
-      "supermarkt": "Penny"
-    }
-  ],
-  "haarspray": [
-    {
-      "preis": 1.49,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 1.55,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 1.59,
-      "supermarkt": "Penny"
-    }
-  ],
-  "haargel": [
-    {
-      "preis": 1.59,
-      "supermarkt": "Aldi Süd"
     },
     {
       "preis": 1.65,
-      "supermarkt": "Lidl"
+      "supermarkt": "Kaufland"
     },
-    {
-      "preis": 1.69,
-      "supermarkt": "Penny"
-    }
-  ],
-  "rasierer": [
-    {
-      "preis": 2.99,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 3.19,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 3.39,
-      "supermarkt": "Penny"
-    }
-  ],
-  "rasiergel": [
     {
       "preis": 1.79,
-      "supermarkt": "Aldi Süd"
+      "supermarkt": "Rewe"
+    }
+  ],
+  "kirschsaft": [
+    {
+      "preis": 1.79,
+      "supermarkt": "Penny"
     },
     {
       "preis": 1.85,
-      "supermarkt": "Lidl"
+      "supermarkt": "Netto"
     },
     {
-      "preis": 1.89,
-      "supermarkt": "Penny"
+      "preis": 1.99,
+      "supermarkt": "Edeka"
     }
   ],
-  "wattestäbchen": [
-    {
-      "preis": 0.65,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 0.69,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 0.75,
-      "supermarkt": "Penny"
-    }
-  ],
-  "wattepads": [
-    {
-      "preis": 0.79,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 0.85,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 0.89,
-      "supermarkt": "Penny"
-    }
-  ],
-  "taschentücher": [
-    {
-      "preis": 0.99,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 1.05,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 1.09,
-      "supermarkt": "Penny"
-    }
-  ],
-  "feuchttücher": [
-    {
-      "preis": 1.19,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 1.25,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 1.29,
-      "supermarkt": "Penny"
-    }
-  ],
-  "windeln": [
-    {
-      "preis": 5.99,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 6.19,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 6.49,
-      "supermarkt": "Penny"
-    }
-  ],
-  "spülmaschinentabs": [
+  "sekt": [
     {
       "preis": 3.99,
       "supermarkt": "Aldi Süd"
@@ -2726,52 +1634,220 @@
     },
     {
       "preis": 4.49,
-      "supermarkt": "Penny"
+      "supermarkt": "Kaufland"
     }
   ],
-  "glasreiniger": [
+  "wodka": [
     {
-      "preis": 1.19,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 1.25,
+      "preis": 9.99,
       "supermarkt": "Lidl"
     },
     {
-      "preis": 1.29,
+      "preis": 10.49,
       "supermarkt": "Penny"
+    },
+    {
+      "preis": 11.49,
+      "supermarkt": "Rewe"
     }
   ],
-  "allzweckreiniger": [
+  "rum": [
     {
-      "preis": 1.09,
+      "preis": 12.99,
+      "supermarkt": "Kaufland"
+    },
+    {
+      "preis": 13.49,
       "supermarkt": "Aldi Süd"
+    },
+    {
+      "preis": 14.49,
+      "supermarkt": "Edeka"
+    }
+  ],
+  "gin": [
+    {
+      "preis": 11.99,
+      "supermarkt": "Lidl"
+    },
+    {
+      "preis": 12.49,
+      "supermarkt": "Penny"
+    },
+    {
+      "preis": 13.99,
+      "supermarkt": "Rewe"
+    }
+  ],
+  "whisky": [
+    {
+      "preis": 13.99,
+      "supermarkt": "Aldi Süd"
+    },
+    {
+      "preis": 14.49,
+      "supermarkt": "Kaufland"
+    },
+    {
+      "preis": 15.99,
+      "supermarkt": "Edeka"
+    }
+  ],
+  "seife": [
+    {
+      "preis": 0.75,
+      "supermarkt": "Penny"
+    },
+    {
+      "preis": 0.79,
+      "supermarkt": "Netto"
+    },
+    {
+      "preis": 0.89,
+      "supermarkt": "Lidl"
+    }
+  ],
+  "deo": [
+    {
+      "preis": 1.35,
+      "supermarkt": "Lidl"
+    },
+    {
+      "preis": 1.39,
+      "supermarkt": "Aldi Süd"
+    },
+    {
+      "preis": 1.55,
+      "supermarkt": "Kaufland"
+    }
+  ],
+  "rasierer": [
+    {
+      "preis": 3.99,
+      "supermarkt": "Penny"
+    },
+    {
+      "preis": 4.19,
+      "supermarkt": "Netto"
+    },
+    {
+      "preis": 4.59,
+      "supermarkt": "Rewe"
+    }
+  ],
+  "duschcreme": [
+    {
+      "preis": 0.95,
+      "supermarkt": "Aldi Süd"
+    },
+    {
+      "preis": 0.99,
+      "supermarkt": "Lidl"
     },
     {
       "preis": 1.15,
+      "supermarkt": "Edeka"
+    }
+  ],
+  "bodylotion": [
+    {
+      "preis": 2.29,
       "supermarkt": "Lidl"
     },
     {
-      "preis": 1.19,
+      "preis": 2.39,
       "supermarkt": "Penny"
+    },
+    {
+      "preis": 2.69,
+      "supermarkt": "Kaufland"
     }
   ],
-  "wc-reiniger": [
+  "sonnencreme": [
     {
-      "preis": 0.99,
+      "preis": 4.99,
       "supermarkt": "Aldi Süd"
     },
     {
-      "preis": 1.05,
+      "preis": 5.29,
       "supermarkt": "Lidl"
     },
     {
-      "preis": 1.09,
+      "preis": 5.99,
+      "supermarkt": "Rewe"
+    }
+  ],
+  "wattestäbchen": [
+    {
+      "preis": 0.65,
       "supermarkt": "Penny"
+    },
+    {
+      "preis": 0.69,
+      "supermarkt": "Netto"
+    },
+    {
+      "preis": 0.75,
+      "supermarkt": "Edeka"
+    }
+  ],
+  "wattenpads": [
+    {
+      "preis": 0.75,
+      "supermarkt": "Lidl"
+    },
+    {
+      "preis": 0.79,
+      "supermarkt": "Aldi Süd"
+    },
+    {
+      "preis": 0.85,
+      "supermarkt": "Kaufland"
+    }
+  ],
+  "pflaster": [
+    {
+      "preis": 1.29,
+      "supermarkt": "Penny"
+    },
+    {
+      "preis": 1.35,
+      "supermarkt": "Netto"
+    },
+    {
+      "preis": 1.49,
+      "supermarkt": "Rewe"
+    }
+  ],
+  "taschentücher": [
+    {
+      "preis": 1.19,
+      "supermarkt": "Lidl"
+    },
+    {
+      "preis": 1.25,
+      "supermarkt": "Aldi Süd"
+    },
+    {
+      "preis": 1.35,
+      "supermarkt": "Kaufland"
     }
   ],
   "müllbeutel": [
+    {
+      "preis": 1.49,
+      "supermarkt": "Penny"
+    },
+    {
+      "preis": 1.55,
+      "supermarkt": "Netto"
+    },
+    {
+      "preis": 1.69,
+      "supermarkt": "Edeka"
+    }
+  ],
+  "alufolie": [
     {
       "preis": 1.29,
       "supermarkt": "Aldi Süd"
@@ -2781,67 +1857,53 @@
       "supermarkt": "Lidl"
     },
     {
-      "preis": 1.39,
-      "supermarkt": "Penny"
+      "preis": 1.49,
+      "supermarkt": "Rewe"
     }
   ],
   "frischhaltefolie": [
     {
-      "preis": 0.99,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 1.05,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 1.09,
+      "preis": 1.19,
       "supermarkt": "Penny"
-    }
-  ],
-  "alufolie": [
+    },
+    {
+      "preis": 1.25,
+      "supermarkt": "Netto"
+    },
     {
       "preis": 1.39,
-      "supermarkt": "Aldi Süd"
-    },
-    {
-      "preis": 1.45,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 1.49,
-      "supermarkt": "Penny"
+      "supermarkt": "Kaufland"
     }
   ],
   "backpapier": [
     {
-      "preis": 1.09,
+      "preis": 0.99,
+      "supermarkt": "Lidl"
+    },
+    {
+      "preis": 1.05,
       "supermarkt": "Aldi Süd"
     },
     {
       "preis": 1.15,
-      "supermarkt": "Lidl"
-    },
-    {
-      "preis": 1.19,
-      "supermarkt": "Penny"
+      "supermarkt": "Edeka"
     }
   ],
   "schwämme": [
     {
       "preis": 0.79,
-      "supermarkt": "Aldi Süd"
+      "supermarkt": "Penny"
     },
     {
       "preis": 0.85,
-      "supermarkt": "Lidl"
+      "supermarkt": "Netto"
     },
     {
-      "preis": 0.89,
-      "supermarkt": "Penny"
+      "preis": 0.95,
+      "supermarkt": "Rewe"
     }
   ],
-  "bodentücher": [
+  "putztücher": [
     {
       "preis": 1.19,
       "supermarkt": "Aldi Süd"
@@ -2851,8 +1913,162 @@
       "supermarkt": "Lidl"
     },
     {
+      "preis": 1.39,
+      "supermarkt": "Kaufland"
+    }
+  ],
+  "glasreiniger": [
+    {
       "preis": 1.29,
       "supermarkt": "Penny"
+    },
+    {
+      "preis": 1.35,
+      "supermarkt": "Netto"
+    },
+    {
+      "preis": 1.49,
+      "supermarkt": "Edeka"
+    }
+  ],
+  "allreiniger": [
+    {
+      "preis": 1.19,
+      "supermarkt": "Lidl"
+    },
+    {
+      "preis": 1.25,
+      "supermarkt": "Aldi Süd"
+    },
+    {
+      "preis": 1.39,
+      "supermarkt": "Kaufland"
+    }
+  ],
+  "wc-reiniger": [
+    {
+      "preis": 1.09,
+      "supermarkt": "Penny"
+    },
+    {
+      "preis": 1.15,
+      "supermarkt": "Netto"
+    },
+    {
+      "preis": 1.29,
+      "supermarkt": "Rewe"
+    }
+  ],
+  "weichspüler": [
+    {
+      "preis": 1.39,
+      "supermarkt": "Aldi Süd"
+    },
+    {
+      "preis": 1.45,
+      "supermarkt": "Lidl"
+    },
+    {
+      "preis": 1.59,
+      "supermarkt": "Kaufland"
+    }
+  ],
+  "geschirrspültabs": [
+    {
+      "preis": 3.49,
+      "supermarkt": "Lidl"
+    },
+    {
+      "preis": 3.69,
+      "supermarkt": "Aldi Süd"
+    },
+    {
+      "preis": 4.19,
+      "supermarkt": "Rewe"
+    }
+  ],
+  "klarspüler": [
+    {
+      "preis": 1.29,
+      "supermarkt": "Penny"
+    },
+    {
+      "preis": 1.35,
+      "supermarkt": "Netto"
+    },
+    {
+      "preis": 1.49,
+      "supermarkt": "Edeka"
+    }
+  ],
+  "maschinreiniger": [
+    {
+      "preis": 1.59,
+      "supermarkt": "Aldi Süd"
+    },
+    {
+      "preis": 1.65,
+      "supermarkt": "Lidl"
+    },
+    {
+      "preis": 1.89,
+      "supermarkt": "Kaufland"
+    }
+  ],
+  "katzenfutter": [
+    {
+      "preis": 0.45,
+      "supermarkt": "Penny"
+    },
+    {
+      "preis": 0.49,
+      "supermarkt": "Netto"
+    },
+    {
+      "preis": 0.55,
+      "supermarkt": "Rewe"
+    }
+  ],
+  "hundefutter": [
+    {
+      "preis": 0.89,
+      "supermarkt": "Aldi Süd"
+    },
+    {
+      "preis": 0.95,
+      "supermarkt": "Lidl"
+    },
+    {
+      "preis": 1.05,
+      "supermarkt": "Kaufland"
+    }
+  ],
+  "katzenstreu": [
+    {
+      "preis": 3.49,
+      "supermarkt": "Lidl"
+    },
+    {
+      "preis": 3.69,
+      "supermarkt": "Penny"
+    },
+    {
+      "preis": 4.09,
+      "supermarkt": "Edeka"
+    }
+  ],
+  "zahnbürste": [
+    {
+      "preis": 1.29,
+      "supermarkt": "Penny"
+    },
+    {
+      "preis": 1.35,
+      "supermarkt": "Netto"
+    },
+    {
+      "preis": 1.49,
+      "supermarkt": "Rewe"
     }
   ]
 }
